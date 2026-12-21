@@ -10,7 +10,7 @@
 - The Password field is empty.
 
 **Steps to Reproduce:**
-1. Open https://actp1.csc.edu.vn/ in Chrome 158 on Windows 11.
+1. Open https://actp1.csc.edu.vn/ in Chrome 120 on Windows 11.
 2. Enter a username in the Username field.
 3. Leave the Password field empty.
 4. Click Login.
